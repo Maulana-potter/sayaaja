@@ -20,7 +20,7 @@ html {
 body {
   font-family: "Inter", sans-serif;
   line-height: 1.6;
-  color: var(--text);
+
   overflow-x: hidden;
 }
 
